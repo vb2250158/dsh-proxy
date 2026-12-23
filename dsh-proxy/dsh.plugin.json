@@ -1,7 +1,7 @@
 {
   "name": "@smanx/dsh-proxy",
   "description": "LAN reverse proxy with native Basic Auth and a settings page for the DSH web app",
-  "version": "0.1.20",
+  "version": "0.1.21",
   "entry": {
     "name": "@smanx/dsh-proxy",
     "inject": [
